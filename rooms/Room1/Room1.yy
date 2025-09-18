@@ -14,16 +14,16 @@
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v1","%Name":"inst_2F0FE790","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2F0FE790","objectId":{"name":"obj_walky","path":"objects/obj_walky/obj_walky.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":160.0,},
-        {"$GMRInstance":"v1","%Name":"inst_52BBCA20","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_52BBCA20","objectId":{"name":"obj_walky","path":"objects/obj_walky/obj_walky.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":512.0,"y":96.0,},
-        {"$GMRInstance":"v1","%Name":"inst_3E095625","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3E095625","objectId":{"name":"obj_walky","path":"objects/obj_walky/obj_walky.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":512.0,"y":224.0,},
-        {"$GMRInstance":"v1","%Name":"inst_575A9BD9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_575A9BD9","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":192.0,},
+        {"$GMRInstance":"v2","%Name":"inst_2F0FE790","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2F0FE790","objectId":{"name":"obj_walky","path":"objects/obj_walky/obj_walky.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":160.0,},
+        {"$GMRInstance":"v2","%Name":"inst_52BBCA20","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_52BBCA20","objectId":{"name":"obj_walky","path":"objects/obj_walky/obj_walky.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":512.0,"y":96.0,},
+        {"$GMRInstance":"v2","%Name":"inst_3E095625","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3E095625","objectId":{"name":"obj_walky","path":"objects/obj_walky/obj_walky.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":512.0,"y":224.0,},
+        {"$GMRInstance":"v2","%Name":"inst_575A9BD9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_575A9BD9","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":224.0,"y":192.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRTileLayer":"","%Name":"tiles","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"tiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":20,"TileCompressedData":[
-          -42,10,6,40,10,17,18,18,19,-4,10,1,30,-11,10,4,27,28,28,29,-10,10,1,40,-5,10,4,27,28,28,29,-6,10,3,2,
-          3,4,-7,10,4,27,28,28,29,-4,10,7,2,3,36,13,35,3,4,-5,10,4,37,38,38,39,-3,10,2,2,36,-5,13,1,14,-3,10,1,
-          41,-6,10,3,41,10,12,-6,13,1,14,-12,10,1,12,-6,13,1,14,-7,10,1,30,-4,10,11,22,26,13,13,25,23,23,24,10,
-          10,30,-7,10,7,30,10,10,22,23,23,24,-24,10,
+    {"$GMRTileLayer":"","%Name":"tiles","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"tiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":88,"TileCompressedData":[
+          -178,10,6,40,10,17,18,18,19,-4,10,1,30,-79,10,4,27,28,28,29,-10,10,1,40,-73,10,4,27,28,28,29,-6,10,3,
+          2,3,4,-75,10,4,27,28,28,29,-4,10,7,2,3,36,13,35,3,4,-73,10,4,37,38,38,39,-3,10,2,2,36,-5,13,1,14,-71,
+          10,1,41,-6,10,3,41,10,12,-6,13,1,14,-80,10,1,12,-6,13,1,14,-75,10,1,30,-4,10,8,22,26,13,13,25,23,23,
+          24,-70,10,1,30,-7,10,7,30,10,10,22,23,23,24,-4648,10,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_main","path":"tilesets/ts_main/ts_main.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
   ],
   "name":"Room1",
@@ -42,10 +42,10 @@
   "resourceType":"GMRoom",
   "resourceVersion":"2.0",
   "roomSettings":{
-    "Height":360,
+    "Height":2000,
     "inheritRoomSettings":false,
     "persistent":false,
-    "Width":640,
+    "Width":2800,
   },
   "sequenceId":null,
   "views":[

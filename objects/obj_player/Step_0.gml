@@ -38,3 +38,33 @@ if (casting_frame == 0) {
 } else {
     casting_frame = max(0, casting_frame - 0.25);
 }
+
+if (x != xprevious || y != yprevious) {
+    var grass_hits = ds_list_create();
+    var count = instance_place_list(x, y, obj_grass, grass_hits, false);
+    
+    for (var i = 0; i < count; i++) {
+        var grass = grass_hits[| i];
+        if (grass.player_offset < 1) {
+            grass.player_offset = 16;
+            grass.player_offset_time = current_time / 1000;
+            // if the player is running to the left, the grass should be pushed to the left
+            if (obj_player.x < obj_player.xprevious) {
+                grass.player_offset_direction = -1;
+            // if the player is running to the right, the grass should be pushed to the right
+            } else if (obj_player.x > obj_player.xprevious) {
+                grass.player_offset_direction = 1;
+            // if the player is running up or down, not side to side, the grass should be
+            // pushed away from the player
+            } else {
+                if (x < obj_player.x) {
+                    grass.player_offset_direction = -1;
+                } else {
+                    grass.player_offset_direction = 1;
+                }
+            }
+        }
+    }
+    
+    ds_list_destroy(grass_hits);
+}
